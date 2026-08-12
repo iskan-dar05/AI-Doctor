@@ -1,0 +1,17 @@
+doctor-ai/
+│
+├── services/
+│   ├── gateway/                # FastAPI
+│   ├── ai-service/             # FastAPI
+│   ├── auth-service/           # Laravel
+│   ├── patient-service/        # Laravel
+│   ├── doctor-service/         # Node.js (NestJS or Express)
+│   ├── appointment-service/    # Node.js
+│   ├── notification-service/   # Node.js
+│   └── file-service/           # FastAPI
+│
+├── frontend/
+│   ├── web/                    # React
+│   └── mobile/                 # React Native
+│
+└── docker-compose.yml

@@ -1,0 +1,16 @@
+syntax  = "proto3";
+
+
+package auth;
+
+service AuthService {
+	rpc GetUserFromToken(GetUserFromTokenRequest)
+		returns (GetUserFromTokenResponse);
+}
+
+message GetUserFromTokenRequest {
+	string token = 1;
+}
+message GetUserFromTokenResponse{
+	string user_id = 1;
+}

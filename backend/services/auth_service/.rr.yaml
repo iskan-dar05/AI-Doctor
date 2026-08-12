@@ -1,0 +1,9 @@
+grpc:
+  listen:
+    address: 0.0.0.0:9001
+
+  proto:
+    - ../proto/auth.proto
+
+  pool:
+    num_workers: 2

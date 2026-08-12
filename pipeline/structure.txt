@@ -1,0 +1,25 @@
+                         USER
+                           │
+                           ▼
+                  ┌─────────────────┐
+                  │ GENERAL AGENT   │
+                  │   SUPERVISOR    │
+                  └────────┬────────┘
+                           │
+                    determines specialty
+                           │
+          ┌────────────────┼────────────────┐
+          ▼                ▼                ▼
+      Cardiology       Neurology       Dermatology
+       PERSONA           PERSONA          PERSONA
+          │                │                │
+          └────────────────┼────────────────┘
+                           ▼
+                    ONE LLM ENGINE
+                           │
+              ┌────────────┼────────────┐
+              ▼            ▼            ▼
+          RAG/pgvector    Tools      Patient DB
+              │            │            │
+              ▼            ▼            ▼
+        Medical Data   External APIs   Patient Data
